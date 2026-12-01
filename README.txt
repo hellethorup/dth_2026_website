@@ -1,1 +1,1 @@
-Website for Assignment 2 i DTH
+Website for examination in Digital Technologies in the Humanities, 2026
