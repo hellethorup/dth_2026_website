@@ -9,6 +9,8 @@ The scam exploits people's trust in medical professionals and established health
 
 The scam is particularly concerning because it targets people experiencing health problems. These individuals may be more receptive to promises of effective treatment, particularly if their condition affects their daily lives. The potential consequences are therefore not limited to finances. Consumers may also make health decisions based on misleading information or postpone seeking appropriate medical treatment.
 
+The carousel below illustrates three central elements of the scam: the AI-generated doctor, the misuse of institutional credibility, and the promotional material used to sell the product.
+
 ### Who and what is involved?
 The scam involves several human, institutional, and technological actors.
 
