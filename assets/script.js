@@ -81,8 +81,11 @@ if (btnLeft && btnRight) {
 document.addEventListener("DOMContentLoaded", function () {
     const params = new URLSearchParams(window.location.search);
     const page = params.get("page");
+    const carousel = document.getElementById("carouselSection");
 
     if (page === "page_four") {
-        document.getElementById("carouselSection").style.display = "block";
+        carousel.style.display = "block";
+    } else {
+        carousel.style.display = "none";
     }
 });
