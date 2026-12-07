@@ -376,3 +376,53 @@ body {
 #carouselSection {
     display: none;
 }
+
+#carouselSection {
+    background-color: #f5ede3;
+    border-radius: 15px;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+#carouselSection h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.carouselArt img {
+    width: 100%;
+    height: auto;
+    max-height: 450px;
+    object-fit: contain;
+    border-radius: 5px;
+}
+
+.carouselArt h3 {
+    text-align: center;
+}
+
+.carouselArt p {
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.carouselBtn {
+    background-color: #b49a80;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 18px;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.carouselBtn:hover {
+    background-color: #94785e;
+}
+
+.carouselSource {
+    font-size: 12px;
+    color: #777;
+    text-align: center;
+    margin-top: 20px;
+}
