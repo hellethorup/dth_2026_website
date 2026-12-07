@@ -77,3 +77,12 @@ if (btnLeft && btnRight) {
   btnLeft.addEventListener("click", (e) => moveCarousel(e, "prev"));
   btnRight.addEventListener("click", (e) => moveCarousel(e, "next"));
 }
+
+document.addEventListener("DOMContentLoaded", function () {
+    const params = new URLSearchParams(window.location.search);
+    const page = params.get("page");
+
+    if (page === "page_four") {
+        document.getElementById("carouselSection").style.display = "block";
+    }
+});

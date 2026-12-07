@@ -34,29 +34,46 @@
         <p>Page three</p>
       </section>
       <p id="charCount" class="lightText"></p>
-      <section>
-        <div id="carouselMain" class="flex">
-          <article class="carouselArt outOfFocusArt" data-artID="1">
-            <h3>headline for article 1</h3>
-            <img src="./assets/images/hirsthals.jpg" alt="article 1 banner image" />
-            <p>This is the text for article 1, you can write here whatever you want.</p>
-          </article>
-          <article class="carouselArt inFocusArt" data-artID="2">
-            <h3>headline for article 2</h3>
-            <img src="./assets/images/monaco.jpg" alt="article 2 banner image" />
-            <p>This is the text for article 2, you can write here whatever you want.</p>
-          </article>
-          <article class="carouselArt outOfFocusArt" data-artID="3">
-            <h3>headline for article 3</h3>
-            <img src="./assets/images/mountains.jpg" alt="article 3 banner image" />
-            <p>This is the text for article 3, you can write here whatever you want.</p>
-          </article>
-        </div>
-        <div id="carouselBtnContainer" class="flex">
-          <button id="carouselBtnLeft" class="carouselBtn">&#x2B9C;</button>
-          <button id="carouselBtnRight" class="carouselBtn">&#x2B9E;</button>
-        </div>
-      </section>
+     <section id="carouselSection">
+
+    <h2>AI Visuals</h2>
+    <div id="carouselMain" class="flex">
+        <article class="carouselArt outOfFocusArt" data-artID="1">
+            <h3>The AI-generated doctor</h3>
+            <img src="./assets/images/Fake_doctor.webp"
+                alt="Portrait of the fictional doctor and AI detection results" />
+            <p>The profile picture of the fictional Dr. Julie Christensen.
+                An AI detection tool identified the image as likely AI-generated.
+                Her professional appearance contributes to the construction
+                of medical authority.</p>
+        </article>
+        <article class="carouselArt inFocusArt" data-artID="2">
+            <h3>Exploiting institutional trust</h3>
+            <img src="./assets/images/fake_ad.webp"
+                alt="Misleading Facebook advertisement featuring Rigshospitalet" />
+            <p>A sponsored Facebook advertisement using the name and image
+                of Rigshospitalet to create the impression that the supplement
+                is supported by an established healthcare institution.</p>
+        </article>
+        <article class="carouselArt outOfFocusArt" data-artID="3">
+            <h3>The advertised product</h3>
+            <img src="./assets/images/Fake_meds.webp"
+                alt="Promotional material for the supplement NordCalm" />
+            <p>Promotional material for NordCalm, using visual representations
+                of health problems and apparent improvements to persuade
+                potential customers.</p>
+        </article>
+    </div>
+    <div id="carouselBtnContainer" class="flex">
+        <button id="carouselBtnLeft" class="carouselBtn">&#8592;</button>
+        <button id="carouselBtnRight" class="carouselBtn">&#8594;</button>
+    </div>
+    <p class="carouselSource">
+        Source: Screenshots reproduced from
+        <a href="https://www.tjekdet.dk/svindel/rigshospitalet-misbruges-i-falsk-laeges-salg-af-tvivlsomme-praeparater">TjekDet</a>
+        (2026). The original website is no longer accessible.
+    </p>
+</section>
     </main>
     <footer>
       <div id="footerBody" class="defaultPageMargin flex">
