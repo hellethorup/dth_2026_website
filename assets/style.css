@@ -454,3 +454,15 @@ body {
 .carouselArt h3 {
     font-size: 16px;
 }
+
+/* Justify the paragraphs */
+#content p {
+  text-align: justify;
+  hyphens: auto;
+  }
+
+  /* Reference list left-aligned */
+  .reference-section p {
+    text-align: left;
+     }
+     

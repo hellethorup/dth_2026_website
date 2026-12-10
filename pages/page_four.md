@@ -1,13 +1,13 @@
 # AI-generated Doctors and Online Health Scams
 
 ### What is the scam?
-In June 2026, TjekDet, a Danish fact-checking media outlet, published an article about a health scam targeting Danes via Facebook. The scam was run by a “person” named Dr. Julie Christensen, who used a Facebook profile to advertise a range of supplements for various conditions (high blood pressure, urinary incontinence, etc.). TjekDet found the profile picture to be AI-generated. At the time of the investigation, the profile had 130 active adverts targeting Danes (Juul, 2026).
+In June 2026, TjekDet, a Danish fact-checking media outlet, published an article about a health scam targeting Danes via Facebook. The scam involved a fictional doctor named Dr. Julie Christensen, who used a Facebook profile to advertise a range of supplements for various conditions (high blood pressure, urinary incontinence, etc.). TjekDet found the profile picture to be AI-generated. At the time of the investigation, the profile had 130 active adverts targeting Danes (Juul, 2026).
 
-The ads falsely claimed that the well-known Danish institutions (Rigshospitalet and Matas) had endorsed the products. They directed people to a website that contained fake medical advice, fake patient testimonials, and fake customer reviews. Some of the images in the ads were AI-generated. Both Rigshospitalet and Matas have both categorically denied any involvement with the products (Juul, 2026).
+The ads falsely claimed that the well-known Danish institutions (Rigshospitalet and Matas) had endorsed the products. They directed people to a website that contained fake medical advice, fake patient testimonials, and fake customer reviews. Some of the images in the ads were AI-generated. Both Rigshospitalet and Matas denied any involvement with the products (Juul, 2026).
 
 The scam exploits people's trust in the medical profession and the healthcare establishment. The people running the adverts go to great lengths to create an environment in which the product appears to be medically validated and socially endorsed. It's all about professional-looking imagery, personal testimonials, and well-known institutional names to create an impression of credibility.
 
-The scam is particularly insidious because it targets people who are already ill. They're far more receptive to the idea of a cure, particularly if the illness is having a real impact on their life. The ramifications are therefore not just financial. You could well have someone make a health decision based on false information and/or delay appropriate medical treatment.
+The scam is particularly concerning because it targets people experiencing health problems, who may be more receptive to promises of effective treatment. The ramifications are therefore not just financial. You could well have someone make a health decision based on false information and/or delay appropriate medical treatment.
 
 The carousel below illustrates three central elements of the scam: the AI-generated doctor, the misuse of institutional credibility, and the promotional material used to sell the product.
 
@@ -30,7 +30,7 @@ The scam includes a number of human, institutional, and technological actors.
 
 These actors are all part of the same network. Generative AI enables the creation of fake personas; Facebook is how you reach the audience and potential customers; the established reputation of the institutions lends credibility to the ads; and commercial sites are where that credibility is turned into potential revenue.
 
-AI doesn't make the scam possible in any way. It's predicated on the existence of the digital infrastructure we have, the commercial advertising ecosystem and the institutional trust that already exists.
+The scam is not made possible by AI alone. It also depends on existing digital infrastructures, commercial advertising systems, and established forms of institutional trust.
 
 
 ### What does AI change?
